@@ -104,6 +104,18 @@
       "tftMeta": {
         "title": "TFT Meta",
         "description": "A boarding composition planner for the video game TFT"
+      },
+      "signalFound": {
+        "title": "Signal Found",
+        "description": "A local-first research dashboard that surfaces recurring user problems in Reddit discussions and turns them into evidence-backed project opportunities."
+      },
+      "screenshotInbox": {
+        "title": "Screenshot Inbox",
+        "description": "A private, local-first inbox for saving screenshots, recognizing their text, and organizing them into searchable actions and reminders."
+      },
+      "sundayRecipes": {
+        "title": "Sunday Recipe Library",
+        "description": "A calm, local-first recipe library for importing, organizing, and keeping favorite recipes close, with optional cross-device sync."
       }
     }
   },

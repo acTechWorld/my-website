@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF1E9"/>
+      <stop offset="1" stop-color="#DCE5D9"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="670" y1="160" x2="1030" y2="565" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#F3F4EC"/>
+    </linearGradient>
+    <filter id="shadow" x="568" y="87" width="550" height="600" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v720H0z"/>
+  <circle cx="1040" cy="80" r="270" fill="#FFFFFF" fill-opacity=".35"/>
+  <circle cx="175" cy="730" r="330" fill="#B7C8B5" fill-opacity=".26"/>
+  <text x="88" y="252" fill="#2D4636" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Screenshot</text>
+  <text x="88" y="316" fill="#2D4636" font-family="Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-2">Inbox.</text>
+  <text x="92" y="359" fill="#758276" font-family="Arial,sans-serif" font-size="18">Save now. Find it when it matters.</text>
+  <rect x="92" y="400" width="154" height="39" rx="19.5" fill="#355743"/>
+  <circle cx="113" cy="420" r="5" fill="#E77953"/>
+  <text x="128" y="425" fill="#FFFDF7" font-family="Arial,sans-serif" font-size="13" font-weight="700">LOCAL FIRST</text>
+  <rect x="610" y="133" width="432" height="480" rx="34" fill="#000" fill-opacity=".18" filter="url(#shadow)"/>
+  <rect x="622" y="104" width="408" height="512" rx="34" fill="#273C2F"/>
+  <rect x="635" y="117" width="382" height="486" rx="25" fill="url(#screen)"/>
+  <rect x="635" y="117" width="382" height="88" rx="25" fill="#294837"/>
+  <path fill="#294837" d="M635 177h382v28H635z"/>
+  <rect x="660" y="146" width="30" height="30" rx="8" fill="#DE7654"/>
+  <path d="M668 161h14M675 154v14" stroke="#FFFDF7" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="702" y="158" fill="#FFFDF7" font-family="Arial,sans-serif" font-size="20" font-weight="700">Remember</text>
+  <text x="660" y="232" fill="#8B9588" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">YOUR INBOX</text>
+  <text x="660" y="270" fill="#26352B" font-family="Arial,sans-serif" font-size="27" font-weight="700">Saved for later</text>
+  <rect x="660" y="292" width="332" height="126" rx="14" fill="#FFFFFF" stroke="#E4E8DF"/>
+  <rect x="675" y="307" width="89" height="96" rx="9" fill="#C8D4C5"/>
+  <rect x="687" y="320" width="65" height="7" rx="3.5" fill="#6C806D"/>
+  <rect x="687" y="336" width="53" height="5" rx="2.5" fill="#93A493"/>
+  <rect x="687" y="348" width="58" height="5" rx="2.5" fill="#93A493"/>
+  <rect x="687" y="360" width="45" height="5" rx="2.5" fill="#93A493"/>
+  <rect x="687" y="382" width="40" height="9" rx="4.5" fill="#F1DCCB"/>
+  <text x="779" y="330" fill="#35443A" font-family="Arial,sans-serif" font-size="15" font-weight="700">Weekend market list</text>
+  <text x="779" y="355" fill="#818A80" font-family="Arial,sans-serif" font-size="12">Text found in screenshot</text>
+  <rect x="779" y="372" width="69" height="22" rx="11" fill="#E9F0E8"/>
+  <text x="793" y="387" fill="#52705B" font-family="Arial,sans-serif" font-size="10" font-weight="700">TO DO</text>
+  <rect x="660" y="434" width="332" height="126" rx="14" fill="#FFFFFF" stroke="#E4E8DF"/>
+  <rect x="675" y="449" width="89" height="96" rx="9" fill="#ECD6CC"/>
+  <rect x="687" y="463" width="62" height="6" rx="3" fill="#B77863"/>
+  <rect x="687" y="478" width="57" height="5" rx="2.5" fill="#C69C8D"/>
+  <rect x="687" y="490" width="64" height="5" rx="2.5" fill="#C69C8D"/>
+  <rect x="687" y="502" width="48" height="5" rx="2.5" fill="#C69C8D"/>
+  <text x="779" y="472" fill="#35443A" font-family="Arial,sans-serif" font-size="15" font-weight="700">Train tickets</text>
+  <text x="779" y="497" fill="#818A80" font-family="Arial,sans-serif" font-size="12">Reminder set for Friday</text>
+  <rect x="779" y="514" width="84" height="22" rx="11" fill="#F8EBE4"/>
+  <text x="792" y="529" fill="#AE674F" font-family="Arial,sans-serif" font-size="10" font-weight="700">REMINDER</text>
+</svg>

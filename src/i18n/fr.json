@@ -104,6 +104,18 @@
       "tftMeta": {
         "title": "TFT Meta",
         "description": "Un planificateur de composition pour le jeu vidéo TFT"
+      },
+      "signalFound": {
+        "title": "Signal Found",
+        "description": "Un tableau de recherche local qui repère les problèmes récurrents dans les discussions Reddit et les transforme en pistes de projets étayées par des preuves."
+      },
+      "screenshotInbox": {
+        "title": "Screenshot Inbox",
+        "description": "Une boîte de réception privée et locale pour enregistrer des captures d’écran, reconnaître leur texte et organiser des actions et rappels consultables."
+      },
+      "sundayRecipes": {
+        "title": "Sunday Recipe Library",
+        "description": "Une bibliothèque de recettes locale et épurée pour importer, organiser et retrouver ses recettes préférées, avec synchronisation multi-appareils en option."
       }
     }
   },

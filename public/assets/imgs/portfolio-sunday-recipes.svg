@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8EFF1"/>
+      <stop offset="1" stop-color="#F0E1E5"/>
+    </linearGradient>
+    <linearGradient id="dish" x1="780" y1="180" x2="1040" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFBF6"/>
+      <stop offset="1" stop-color="#E9E1D7"/>
+    </linearGradient>
+    <filter id="shadow" x="528" y="86" width="642" height="590" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v720H0z"/>
+  <circle cx="1100" cy="42" r="250" fill="#FFFFFF" fill-opacity=".37"/>
+  <circle cx="102" cy="683" r="260" fill="#DDBBC6" fill-opacity=".23"/>
+  <text x="88" y="254" fill="#684457" font-family="Georgia,serif" font-size="68" font-weight="700" letter-spacing="-2">Sunday</text>
+  <text x="88" y="323" fill="#684457" font-family="Georgia,serif" font-size="68" font-weight="700" letter-spacing="-2">Recipes.</text>
+  <text x="93" y="370" fill="#99838C" font-family="Arial,sans-serif" font-size="18">A quiet home for the ones worth keeping.</text>
+  <rect x="92" y="412" width="178" height="40" rx="20" fill="#70445B"/>
+  <path d="M112 432h14m-7-7v14" stroke="#FFF9F6" stroke-width="2" stroke-linecap="round"/>
+  <text x="138" y="437" fill="#FFF9F6" font-family="Arial,sans-serif" font-size="13" font-weight="700">RECIPE BOX</text>
+  <rect x="593" y="125" width="520" height="490" rx="28" fill="#000" fill-opacity=".14" filter="url(#shadow)"/>
+  <rect x="604" y="109" width="500" height="496" rx="24" fill="#FFFCF8"/>
+  <rect x="604" y="109" width="500" height="68" rx="24" fill="#FFFCF8"/>
+  <path d="M604 153h500v24H604z" fill="#FFFCF8"/>
+  <circle cx="641" cy="143" r="17" fill="#CF7F96"/>
+  <text x="636" y="150" fill="#FFF" font-family="Georgia,serif" font-size="21" font-weight="700">s</text>
+  <text x="671" y="149" fill="#342C32" font-family="Georgia,serif" font-size="23" font-weight="700">sunday</text>
+  <rect x="948" y="132" width="121" height="27" rx="13.5" fill="#F5E9ED"/>
+  <circle cx="965" cy="145" r="4" fill="#A97B8D"/>
+  <text x="977" y="149" fill="#806A76" font-family="Arial,sans-serif" font-size="10" font-weight="700">ON THIS DEVICE</text>
+  <rect x="634" y="199" width="440" height="50" rx="10" fill="#F7F1F2"/>
+  <circle cx="660" cy="224" r="8" stroke="#A1989F" stroke-width="2"/>
+  <path d="m666 230 6 6" stroke="#A1989F" stroke-width="2" stroke-linecap="round"/>
+  <text x="685" y="229" fill="#A1989F" font-family="Arial,sans-serif" font-size="13">Search recipes and ingredients</text>
+  <text x="636" y="283" fill="#A1989F" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">YOUR COLLECTION</text>
+  <rect x="634" y="302" width="211" height="272" rx="13" fill="#F1E6EA"/>
+  <rect x="856" y="302" width="218" height="272" rx="13" fill="#EFE4E8"/>
+  <circle cx="739" cy="407" r="67" fill="url(#dish)"/>
+  <circle cx="739" cy="407" r="51" fill="#D9A55F"/>
+  <circle cx="724" cy="393" r="8" fill="#718052"/>
+  <circle cx="751" cy="382" r="7" fill="#6F8150"/>
+  <circle cx="760" cy="417" r="9" fill="#9A643A"/>
+  <circle cx="727" cy="426" r="6" fill="#F2D999"/>
+  <circle cx="748" cy="437" r="5" fill="#718052"/>
+  <text x="652" y="503" fill="#342C32" font-family="Georgia,serif" font-size="17" font-weight="700">Sunday shakshuka</text>
+  <text x="652" y="529" fill="#9A8B91" font-family="Arial,sans-serif" font-size="10">BRUNCH · 30 MIN</text>
+  <path d="M668 332c13 25 27 25 40 0 13 25 27 25 40 0 13 25 27 25 40 0" stroke="#C98973" stroke-width="5" stroke-linecap="round"/>
+  <path d="M668 361c13 25 27 25 40 0 13 25 27 25 40 0 13 25 27 25 40 0" stroke="#769074" stroke-width="5" stroke-linecap="round"/>
+  <text x="876" y="421" fill="#684457" font-family="Georgia,serif" font-size="30" font-weight="700">+ 24</text>
+  <text x="876" y="450" fill="#8D7A83" font-family="Arial,sans-serif" font-size="12">recipes to keep</text>
+  <rect x="876" y="484" width="156" height="1" fill="#DCCED3"/>
+  <text x="876" y="517" fill="#98868E" font-family="Arial,sans-serif" font-size="11">IMPORT FROM A LINK</text>
+  <circle cx="1029" cy="517" r="12" fill="#CF7F96"/>
+  <path d="M1029 511v12m-6-6h12" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
