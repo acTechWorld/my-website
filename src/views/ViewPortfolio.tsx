@@ -17,6 +17,24 @@ interface Project {
 
 const projects: Project[] = [
   {
+    key: "signalFound",
+    tech: ["AI", "React", "TypeScript", "FastAPI", "Python"],
+    image: "/assets/imgs/portfolio-signal-found.svg",
+    link: "https://reddit-signal.actechworld.com/",
+  },
+  {
+    key: "screenshotInbox",
+    tech: ["React", "TypeScript", "Tesseract.js", "PWA"],
+    image: "/assets/imgs/portfolio-screenshot-inbox.svg",
+    link: "https://inbox.actechworld.com/",
+  },
+  {
+    key: "sundayRecipes",
+    tech: ["React", "TypeScript", "PWA", "Firebase"],
+    image: "/assets/imgs/portfolio-sunday-recipes.svg",
+    link: "https://sunday.actechworld.com/",
+  },
+  {
     key: "vueDragPlayground",
     tech: ["Vue.js", "TypeScript"],
     image: "/assets/imgs/portfolio-1.png",
@@ -57,24 +75,6 @@ const projects: Project[] = [
     image: "/assets/imgs/portfolio-4.png",
     link: "/",
     github: "https://github.com/acTechWorld/my-website",
-  },
-  {
-    key: "signalFound",
-    tech: ["React", "TypeScript", "FastAPI", "Python"],
-    image: "/assets/imgs/portfolio-signal-found.svg",
-    link: "https://reddit-signal.actechworld.com/",
-  },
-  {
-    key: "screenshotInbox",
-    tech: ["React", "TypeScript", "Tesseract.js", "PWA"],
-    image: "/assets/imgs/portfolio-screenshot-inbox.svg",
-    link: "https://inbox.actechworld.com/",
-  },
-  {
-    key: "sundayRecipes",
-    tech: ["React", "TypeScript", "PWA", "Firebase"],
-    image: "/assets/imgs/portfolio-sunday-recipes.svg",
-    link: "https://sunday.actechworld.com/",
   },
 ];
 
